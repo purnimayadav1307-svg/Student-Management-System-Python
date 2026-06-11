@@ -13,6 +13,10 @@ A Python-based Student Management System that allows users to manage student rec
 - File Handling for Data Storage
 - Duplicate Roll Number Validation
 
+## Program Screenshot
+
+[Student Management System](screenshot.png)
+
 ## Technologies Used
 
 * Python
