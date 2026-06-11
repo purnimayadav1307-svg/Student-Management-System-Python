@@ -4,11 +4,14 @@ A Python-based Student Management System that allows users to manage student rec
 
 ## Features
 
-* Add Student
-* View Students
-* Search Student
-* Update Student
-* Delete Student
+- Add Student
+- View Students
+- Search Student
+- Update Student
+- Delete Student
+- Exit System
+- File Handling for Data Storage
+- Duplicate Roll Number Validation
 
 ## Technologies Used
 
